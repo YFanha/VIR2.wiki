@@ -1,1 +1,2 @@
-Welcome to the VIR2 wiki!
+# Schema
+![Concept schéma](https://github.com/YFanha/VIR2/blob/main/Documentation/VIR2.png)
